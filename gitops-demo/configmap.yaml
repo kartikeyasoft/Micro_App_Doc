@@ -12,10 +12,9 @@ data:
       <title>Argo CD GitOps Demo - Version 2</title>
     </head>
     <body>
-      <h1>Welcome to Argo CD GitOps - Version 2!</h1>
-      <p>Application updated through GitHub.</p>
-      <p>Kubernetes: VirtualBox Local Cluster</p>
-      <p>Deployment: Managed by Argo CD</p>
-      <p>GitOps: Configuration synchronized successfully.</p>
+       <h1>Welcome to Argo CD GitOps - Version 3!</h1>
+       <p>Automatic deployment through Argo CD.</p>
+       <p>Kubernetes: VirtualBox Local Cluster</p>
+       <p>GitOps: Automated synchronization successful.</p>
     </body>
     </html>
