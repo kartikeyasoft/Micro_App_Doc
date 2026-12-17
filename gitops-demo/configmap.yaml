@@ -9,10 +9,10 @@ data:
     <!DOCTYPE html>
     <html>
     <head>
-      <title>Argo CD GitOps Demo - Version 2</title>
+      <title>Argo CD GitOps Demo - Version 3</title>
     </head>
     <body>
-      Welcome to Argo CD GitOps - Version 2!
+      Welcome to Argo CD GitOps - Version 3!
       Application updated through GitHub.
       Kubernetes: VirtualBox Local Cluster
       Deployment: Managed by Argo CD

@@ -18,7 +18,7 @@ spec:
       labels:
         app: gitops-demo
       annotations:
-        gitops-demo/config-version: "2"
+        gitops-demo/config-version: "3"
 
     spec:
       containers:
