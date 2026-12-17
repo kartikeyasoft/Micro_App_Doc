@@ -1,13 +1,21 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Argo CD GitOps Demo - Version 2</title>
-</head>
-<body>
-    <h1>Welcome to Argo CD GitOps - Version 2!</h1>
-    <p>Application updated through GitHub.</p>
-    <p>Kubernetes: VirtualBox Local Cluster</p>
-    <p>Deployment: Managed by Argo CD</p>
-    <p>GitOps: Configuration synchronized successfully.</p>
-</body>
-</html>
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: gitops-demo-html
+  namespace: gitops-demo
+
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>Argo CD GitOps Demo - Version 2</title>
+    </head>
+    <body>
+      <h1>Welcome to Argo CD GitOps - Version 2!</h1>
+      <p>Application updated through GitHub.</p>
+      <p>Kubernetes: VirtualBox Local Cluster</p>
+      <p>Deployment: Managed by Argo CD</p>
+      <p>GitOps: Configuration synchronized successfully.</p>
+    </body>
+    </html>
