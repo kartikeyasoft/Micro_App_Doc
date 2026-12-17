@@ -18,6 +18,12 @@ spec:
     metadata:
       labels:
         app: gitops-demo
+  template:
+    metadata:
+      labels:
+        app: gitops-demo
+      annotations:
+        gitops-demo/config-version: "2"
 
     spec:
       containers:
