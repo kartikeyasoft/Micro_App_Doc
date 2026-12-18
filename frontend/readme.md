@@ -1,80 +1,4 @@
-Let's redesign your existing Micro_App website as a modern **Premium Black & Gold Microservices Dashboard**.
-
-The design will have a dark premium background, gold highlights, responsive service cards, live API health indicators and improved forms.
-
-We'll retain your existing functionality:
-
-- Auth registration and login.
-- User profile creation and listing.
-- Item creation and listing.
-- NGINX API routing.
-- Existing backend endpoints and database integration.
-- Existing NodePort `30080`.
-
-## **1. New Frontend design**
-
-## **KS**
-
-## **KartikeyaSoft**
-
-**MICRO_APP PLATFORM**
-
-DEV · LIVE
-
-**MICROSERVICES DEVELOPMENT CONSOLE**
-
-# **One platform. Three services.**
-
-Manage authentication, user profiles and inventory from one unified workspace.
-
-**Auth**
-
-Connected
-
-**User**
-
-Connected
-
-**Item**
-
-Connected
-
-**Authentication**
-
-Service
-
-Sign in or create an account
-
-Username
-
-Password
-
-**Login**
-
-**Register**
-
-Illustrative design preview — the actual page will retain all existing API actions and fields.
-
-## **2. Back up your existing files**
-
-In Windows Git Bash, from `/e/Micro_App`, run:
-
-```
-mkdir -p "$HOME/microapp-frontend-backup"
-
-cp frontend/fdata/index.html \
-  "$HOME/microapp-frontend-backup/index.html"
-
-cp frontend/fdata/css/style.css \
-  "$HOME/microapp-frontend-backup/style.css"
-
-cp frontend/fdata/js/app.js \
-  "$HOME/microapp-frontend-backup/app.js"
-```
-
-These backups are outside your Git repository and Docker build context.
-
-## **3. Replace&#x20;**`frontend/fdata/index.html`
+## **1. Replace&#x20;**`frontend/fdata/index.html`
 
 Open the file:
 
@@ -397,7 +321,7 @@ Replace its complete contents with:
 
 ```
 
-## **4. Replace&#x20;**`frontend/fdata/css/style.css`
+## **2. Replace&#x20;**`frontend/fdata/css/style.css`
 
 Open:
 
@@ -1218,7 +1142,7 @@ input:focus {
 
 ```
 
-## **5. Replace&#x20;**`frontend/fdata/js/app.js`
+## **3. Replace&#x20;**`frontend/fdata/js/app.js`
 
 Open:
 
@@ -1499,7 +1423,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 This preserves the existing API endpoints and form operations. It also adds a live health check for all three backend services when the page loads.
 
-## **6. Validate the new Frontend**
+## **4. Validate the new Frontend**
 
 After saving all three files, run in Git Bash:
 
@@ -1532,7 +1456,7 @@ grep -nE 'function (register|login|createUser|loadUsers|createItem|loadItems|che
   frontend/fdata/js/app.js
 ```
 
-## **7. Commit and trigger Frontend CI/CD**
+## **5. Commit and trigger Frontend CI/CD**
 
 Once the changes are reviewed, stage only these three files:
 
@@ -1561,29 +1485,3 @@ git push origin main
 
 Do not use `git add .`, because we want to exclude any unrelated files in your working directory.
 
-## **8. Verify the live website**
-
-After the Frontend pipeline succeeds and Argo CD reports `Synced` and `Healthy`, open:
-
-[Open the updated Micro_App dashboard](http://192.168.56.11:30080?utm_source=chatgpt.com)
-
-Use **Ctrl + F5** to force-refresh the browser and bypass its cached CSS and JavaScript.
-
-Then verify:
-
-- Premium Black & Gold dashboard appears.
-- All three backend health cards show their status.
-- Registration and login still work.
-- User creation and listing still work.
-- Item creation and listing still work.
-- Existing NGINX API routing still works.
-
-
-
-Expected final result
-
-&#x20;A redesigned frontend running from the new ACR image, automatically deployed through Azure DevOps and Argo CD.
-
-
-
-Please complete the file replacements and share the Git validation output before committing.
